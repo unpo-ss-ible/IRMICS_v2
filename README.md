@@ -45,3 +45,13 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
 ## Folder Structure
+`app/`  - Pages, layouts, routing and API endpoints  
+`components/`  - Reusable React components  
+`lib/`  - Shared libraries, database connections and utilities  
+`models/`  - MongoDB/Mongoose schemas and models  
+`services/`  - Business logic and database operations  
+`hooks/`  - Custom React hooks  
+`types/`  - TypeScript interfaces and types  
+`constants/`  - Static application values  
+`config/`  - Application configuration  
+
